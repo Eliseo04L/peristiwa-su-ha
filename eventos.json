@@ -45,13 +45,13 @@
     "id": "el-renacer",
     "nombre": "El renacer",
     "descripcion": "Todos renacen, enfrentan cambios y sobreviven para evitar que Null destruya su mundo.",
-    "etiqueta": "Evento en espera",
-    "estado": "En desarrollo",
+    "etiqueta": "En curso",
+    "estado": "En curso",
     "minecraftVersion": "1.20.1",
     "forgeVersion": "47.4.10",
-    "version": "19",
+    "version": "20",
     "imagen": "https://raw.githubusercontent.com/Eliseo04L/peristiwa-su-ha/main/eventos/el-renacer/imagen.png",
-    "packageUrl": "https://github.com/Eliseo04L/peristiwa-su-ha/releases/download/suha-event-el-renacer-1ba68345/paquete-el-renacer-v19-06586034658d.zip",
+    "packageUrl": "https://github.com/Eliseo04L/peristiwa-su-ha/releases/download/suha-event-el-renacer-1ba68345/paquete-el-renacer-v20-a7c48d7c8945.zip",
     "visible": true,
     "desinstalarAutomaticamente": false
   }
