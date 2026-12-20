@@ -49,9 +49,9 @@
     "estado": "En curso",
     "minecraftVersion": "1.20.1",
     "forgeVersion": "47.4.10",
-    "version": "25",
+    "version": "26",
     "imagen": "https://raw.githubusercontent.com/Eliseo04L/peristiwa-su-ha/main/eventos/el-renacer/imagen.png",
-    "packageUrl": "https://github.com/Eliseo04L/peristiwa-su-ha/releases/download/suha-event-el-renacer-1ba68345/paquete-el-renacer-v25-41fd49c6568d.zip",
+    "packageUrl": "https://github.com/Eliseo04L/peristiwa-su-ha/releases/download/suha-event-el-renacer-1ba68345/paquete-el-renacer-v26-b710d31b1035.zip",
     "visible": true,
     "desinstalarAutomaticamente": false
   }
