@@ -1,1 +1,21 @@
-
+{
+  "activo": true,
+  "cuadro": {
+    "activo": true,
+    "titulo": "¡Crea tu propio servidor!",
+    "descripcion": "Disfruta de un servidor con tus amigos.",
+    "imagen": "",
+    "enlace": "https://example.com",
+    "desde": "",
+    "hasta": ""
+  },
+  "banner": {
+    "activo": true,
+    "titulo": "¡Oferta exclusiva para jugadores de Su-Ha!",
+    "descripcion": "Consigue un 20% de descuento.",
+    "imagen": "",
+    "enlace": "https://example.com",
+    "desde": "",
+    "hasta": ""
+  }
+}
