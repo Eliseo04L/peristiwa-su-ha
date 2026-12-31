@@ -52,7 +52,7 @@
     "version": "32",
     "imagen": "https://raw.githubusercontent.com/Eliseo04L/peristiwa-su-ha/main/eventos/el-renacer/imagen.png",
     "packageUrl": "https://github.com/Eliseo04L/peristiwa-su-ha/releases/download/suha-event-el-renacer-1ba68345/paquete-el-renacer-v32-6e01cf507e68.zip",
-    "visible": true,
+    "visible": false,
     "desinstalarAutomaticamente": false
   }
 ]
